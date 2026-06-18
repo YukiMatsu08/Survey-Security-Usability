@@ -1,0 +1,58 @@
+/* 全体のフォントを読みやすくし、背景を少し温かみのあるグレーに */
+body {
+    font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+    background-color: #f7f9fc;
+    color: #333;
+    line-height: 1.6;
+}
+
+#app {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 16px; /* 角を大きく丸くする */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); /* 影を柔らかくする */
+}
+
+h1, h2 {
+    color: #4a90e2; /* 少し明るい青色に変更 */
+    text-align: center;
+}
+
+/* ボタンのデザインを柔らかく */
+button {
+    display: block;
+    margin: 15px 0;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px; /* ボタンも丸く */
+    background-color: #e1e8ed;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #d1d8dd;
+}
+
+/* 選択肢ボタンを強調 */
+#options-container button {
+    background-color: #ffffff;
+    border: 2px solid #e1e8ed;
+    font-size: 16px;
+}
+
+#options-container button:hover {
+    border-color: #4a90e2;
+    color: #4a90e2;
+}
+
+/* 進捗表示を控えめに */
+#progress {
+    font-size: 0.9em;
+    color: #888;
+    text-align: center;
+    margin-bottom: 20px;
+}

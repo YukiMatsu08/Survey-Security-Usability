@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <title>アンケートシステム</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div id="app">
+    <section id="opening-screen">
+      <h1>アンケート開始</h1>
+      <p id="description"></p>
+      <input type="text" id="user-id" placeholder="社員番号を入力">
+      <button onclick="startSurvey()">開始する</button>
+    </section>
+
+    <section id="survey-screen" style="display:none;">
+      <p id="progress"></p>
+      <h2 id="question-text"></h2>
+      <div id="options-container"></div>
+      <button id="prev-btn" onclick="goPrev()">戻る</button>
+      <button id="next-btn" onclick="goNext()">次へ</button>
+    </section>
+
+    <section id="review-screen" style="display:none;">
+      <h2>回答内容の確認</h2>
+      <div id="review-list"></div>
+      <button onclick="submitSurvey()">送信する</button>
+      <button onclick="showScreen('opening-screen')">最初からやり直す</button>
+    </section>
+
+    <section id="thanks-screen" style="display:none;">
+      <h2>回答ありがとうございました！</h2>
+    </section>
+  </div>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
